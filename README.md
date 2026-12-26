@@ -36,12 +36,6 @@ I design and build interactive 3D and WebGL experiences, games, VR/AR, and AI ap
 
 ---
 
-## Live demo
-
-**[Qasr Masterplan](https://qasr-masterplan.looks-sh.workers.dev/)** · an interactive 3D masterplan for off-plan developments, running in the browser.
-
----
-
 ## Open source
 
 - **[seven-al-hamra](https://github.com/tawfff/seven-al-hamra)** · the walkable SEVEN Al Hamra replica.
